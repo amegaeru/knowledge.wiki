@@ -9,3 +9,6 @@
 [4-2.java](https://github.com/amegaeru/knowledge/wiki/4-2.java)
 
 [5-1.terraform](https://github.com/amegaeru/knowledge/wiki/5-1.terraform)
+
+[6-1.mysql](https://github.com/amegaeru/knowledge/wiki/6-1.mysql)
+[6-2.postgresql](https://github.com/amegaeru/knowledge/wiki/6-2.postgresql)
