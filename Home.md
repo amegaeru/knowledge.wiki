@@ -1,4 +1,4 @@
 # Welcome to the toranomaki!
-[markdown_sample.md](https://github.com/amegaeru/knowledge/blob/main/1.markdown/markdown_sample.md)
+[1.markdown](https://github.com/amegaeru/knowledge/wiki/1.markdown)
 
 [1.node.js](https://github.com/amegaeru/knowledge/nodejs)
